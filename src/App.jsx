@@ -10,19 +10,19 @@ function App() {
     <div className="App">
       <Navbar />
       <main>
-        <section id="home" className="relative z-10 h-screen">
+        <section id="home" className="relative z-10">
           <Home />
         </section>
-        <section id="about" className="relative z-10 min-h-screen md:h-screen">
+        <section id="about" className="relative z-10 min-h-screen">
           <About />
         </section>
-        <section id="skills" className="relative z-10 min-h-screen md:h-screen">
+        <section id="skills" className="relative z-10 min-h-screen">
           <Skills />
         </section>
-        <section id="projects" className="relative z-10 min-h-screen md:h-screen">
+        <section id="projects" className="relative z-10 min-h-screen">
           <Projects />
         </section>
-        <section id="contact" className="relative z-10 min-h-screen md:h-screen">
+        <section id="contact" className="relative z-10 min-h-screen">
           <Contact />
         </section>
       </main>

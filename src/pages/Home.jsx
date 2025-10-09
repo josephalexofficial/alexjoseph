@@ -51,14 +51,14 @@ const Home = () => {
         <div className="absolute bottom-40 left-1/3 w-1.5 h-1.5 bg-primary/25 rounded-full animate-ping delay-500"></div>
       </div>
       
-      <div className="max-w-6xl mx-auto text-center relative z-10 flex flex-col justify-between h-full pt-12 sm:pt-16 pb-4 sm:pb-6">
-        <div className="flex-1 flex flex-col justify-center">
+      <div className="max-w-6xl mx-auto text-center relative z-10 flex flex-col justify-center h-[calc(100vh-4rem)] xs:h-[calc(100vh-3.5rem)] sm:h-[calc(100vh-3rem)] py-2 xs:py-3 sm:py-4 md:py-6 lg:py-8 px-3 xs:px-4 sm:px-6 md:px-8 lg:px-10">
+        <div className="space-y-3 xs:space-y-4 sm:space-y-4 md:space-y-5 lg:space-y-6 xl:space-y-7">
           {/* Enhanced Profile Photo with professional styling */}
-          <div className="relative mb-3 sm:mb-4">
+          <div className="relative mb-3 sm:mb-2">
             {/* Professional ring around photo */}
-            <div className="absolute inset-0 w-36 h-36 sm:w-52 sm:h-52 md:w-60 md:h-60 lg:w-68 lg:h-68 mx-auto rounded-full bg-gradient-to-r from-primary via-blue-500 to-primary animate-spin-slow opacity-20"></div>
+            <div className="absolute inset-0 w-32 h-32 xs:w-36 xs:h-36 sm:w-44 sm:h-44 md:w-52 md:h-52 lg:w-60 lg:h-60 xl:w-68 xl:h-68 mx-auto rounded-full bg-gradient-to-r from-primary via-blue-500 to-primary animate-spin-slow opacity-20"></div>
             
-            <div className="w-32 h-32 sm:w-48 sm:h-48 md:w-56 md:h-56 lg:w-64 lg:h-64 rounded-full mx-auto shadow-2xl backdrop-blur-sm border-4 border-white/30 relative overflow-hidden group transform transition-all duration-500 hover:scale-105">
+            <div className="w-28 h-28 xs:w-32 xs:h-32 sm:w-40 sm:h-40 md:w-48 md:h-48 lg:w-56 lg:h-56 xl:w-64 xl:h-64 rounded-full mx-auto shadow-2xl backdrop-blur-sm border-4 border-white/30 relative overflow-hidden group transform transition-all duration-500 hover:scale-105">
               <img 
                 src={profileImage} 
                 alt="Alex Joseph - Professional Profile Photo" 
@@ -73,44 +73,38 @@ const Home = () => {
             </div>
           </div>
           
-          <div className="space-y-1">
+          <div className="space-y-2 xs:space-y-3 sm:space-y-2">
             {/* Professional greeting with enhanced typography */}
-            <div className="mb-1">
-              <p className="text-sm sm:text-base text-gray-700 font-semibold mb-1 tracking-wider uppercase bg-white/20 backdrop-blur-sm px-4 py-1 rounded-full inline-block border border-white/30">
+            <div className="mb-2 xs:mb-3 sm:mb-2">
+              <p className="text-xs xs:text-sm sm:text-sm text-gray-700 font-semibold mb-1 xs:mb-2 tracking-wider uppercase bg-white/20 backdrop-blur-sm px-3 xs:px-4 py-1 xs:py-1.5 rounded-full inline-block border border-white/30">
                 Welcome to my digital space
               </p>
-              <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black text-gray-900 mb-2 leading-tight drop-shadow-lg">
-                Hi, I'm <span className="block md:inline text-primary drop-shadow-md">
+              <h1 className="text-2xl xs:text-3xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-black text-gray-900 mb-1 xs:mb-2 sm:mb-2 leading-tight drop-shadow-lg">
+                Hi, I'm <span className="block sm:inline text-primary drop-shadow-md">
                   Alex Joseph
                 </span>
               </h1>
             </div>
             
-            <div className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-700 mb-1 h-12 sm:h-14 md:h-16 lg:h-18 flex items-center justify-center leading-relaxed bg-white/10 backdrop-blur-sm rounded-2xl border border-white/20 mx-4">
+            <div className="text-lg xs:text-xl sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold text-gray-700 mb-1 xs:mb-2 h-10 xs:h-12 sm:h-12 md:h-14 lg:h-16 xl:h-18 flex items-center justify-center leading-relaxed bg-white/10 backdrop-blur-sm rounded-lg xs:rounded-xl sm:rounded-2xl border border-white/20 mx-1 xs:mx-2 sm:mx-2">
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-blue-500 leading-relaxed drop-shadow-sm">
                 {currentText}
               </span>
               <span className="animate-pulse text-primary ml-1 drop-shadow-sm">|</span>
             </div>
-            
-            <p className="text-base sm:text-lg md:text-xl lg:text-2xl text-gray-800 max-w-4xl mx-auto leading-relaxed font-medium px-6 py-4 bg-white/15 backdrop-blur-sm rounded-2xl border border-white/25 shadow-lg">
-              <span className="text-primary font-bold text-2xl sm:text-3xl leading-none drop-shadow-sm">"</span>
-              Crafting digital experiences that bridge the gap between innovative design and cutting-edge technology.
-              <span className="text-primary font-bold text-2xl sm:text-3xl leading-none drop-shadow-sm">"</span>
-            </p>
           </div>
-        </div>
-
-        {/* Enhanced CTA buttons */}
-        <div className="flex-shrink-0 -mt-8 sm:mt-0">
-          <div className="flex flex-col sm:flex-row gap-6 justify-center items-center px-4">
+          
+          
+          {/* Enhanced CTA buttons */}
+          <div className="mt-4 xs:mt-5 sm:mt-4">
+            <div className="flex flex-col sm:flex-row gap-3 xs:gap-4 sm:gap-4 justify-center items-center px-2 xs:px-3 sm:px-2">
             <a
               href="#contact"
-              className="group relative bg-gradient-to-r from-primary to-blue-600 text-white px-8 py-3 sm:px-10 sm:py-4 rounded-2xl font-bold text-base sm:text-lg hover:from-blue-600 hover:to-primary transition-all duration-300 shadow-xl hover:shadow-2xl transform hover:-translate-y-2 hover:scale-105 overflow-hidden"
+              className="group relative bg-gradient-to-r from-primary to-blue-600 text-white px-6 xs:px-8 py-2.5 xs:py-3 sm:px-6 sm:py-2.5 rounded-lg xs:rounded-xl sm:rounded-xl font-bold text-sm xs:text-base sm:text-base hover:from-blue-600 hover:to-primary transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1 hover:scale-105 overflow-hidden w-full sm:w-auto max-w-xs xs:max-w-sm"
             >
-              <span className="relative z-10 flex items-center gap-2">
-                Hire Me
-                <svg className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <span className="relative z-10 flex items-center justify-center gap-2 w-full">
+                <span>Hire Me</span>
+                <svg className="w-4 h-4 sm:w-5 sm:h-5 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
                 </svg>
               </span>
@@ -127,16 +121,17 @@ const Home = () => {
             
             <a
               href="#projects"
-              className="group relative border-2 border-primary text-primary px-8 py-3 sm:px-10 sm:py-4 rounded-2xl font-bold text-base sm:text-lg hover:bg-primary hover:text-white transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-2 hover:scale-105 backdrop-blur-sm bg-white/80"
+              className="group relative border-2 border-primary text-primary px-6 xs:px-8 py-2.5 xs:py-3 sm:px-6 sm:py-2.5 rounded-lg xs:rounded-xl sm:rounded-xl font-bold text-sm xs:text-base sm:text-base hover:bg-primary hover:text-white transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1 hover:scale-105 backdrop-blur-sm bg-white/80 w-full sm:w-auto max-w-xs xs:max-w-sm"
             >
-              <span className="flex items-center gap-2">
-                View Work
-                <svg className="w-5 h-5 group-hover:rotate-12 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <span className="flex items-center justify-center gap-2 w-full">
+                <span>View Work</span>
+                <svg className="w-4 h-4 sm:w-5 sm:h-5 group-hover:rotate-12 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
                 </svg>
               </span>
             </a>
+            </div>
           </div>
         </div>
       </div>

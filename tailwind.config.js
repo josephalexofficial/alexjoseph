@@ -13,6 +13,12 @@ export default {
       animation: {
         'spin-slow': 'spin 8s linear infinite',
       },
+      screens: {
+        'xs': '475px',
+        // Small phones: 320px-474px (default)
+        // Large phones: 475px-639px (xs)
+        // Tablets: 640px+ (sm)
+      },
     },
   },
   plugins: [],

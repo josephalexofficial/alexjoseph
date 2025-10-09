@@ -44,7 +44,7 @@ const Navbar = () => {
   };
 
   return (
-    <nav className={`fixed w-full top-0 z-40 transition-all duration-300 ease-in-out ${
+    <nav className={`sticky w-full top-0 z-40 transition-all duration-300 ease-in-out ${
       scrolled 
         ? 'bg-white/95 backdrop-blur-xl shadow-2xl border-b border-gray-200/50' 
         : 'bg-primary/95 backdrop-blur-md shadow-lg border-b border-white/20'
